@@ -3,7 +3,7 @@
 
 package:
   name: r-kde1d
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 832516b824242d4ec88b993b7373011449f54b58aa09187e5dc6a37a21458180
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
